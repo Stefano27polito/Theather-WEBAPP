@@ -1,0 +1,22 @@
+.theater-screen {
+  border: 1px solid #adb5bd;
+  background-color: #e9ecef;
+  text-align: center;
+  font-weight: 600;
+  padding: 0.35rem;
+}
+
+.theater-map {
+  overflow-x: auto;
+}
+
+.row-label {
+  width: 2rem;
+  font-weight: 600;
+}
+
+.seat-button {
+  width: 2.4rem;
+  height: 2.2rem;
+  padding: 0;
+}
